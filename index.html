@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Club des Financiers du Nord</title>
+  <meta name="description" content="Club des Financiers du Nord — événements, documentation et membres du bureau." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo-area" data-section="home" aria-label="Accueil">
+      <img src="/logo.jpg" alt="Logo Club des Financiers du Nord" class="logo-img">
+      <span class="logo-text">Club des Financiers du Nord</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigation principale">
+      <button class="nav-link active" data-section="home">Accueil</button>
+      <button class="nav-link" data-section="events">Événements</button>
+      <button class="nav-link" data-section="partners">Partenaires</button>
+      <button class="nav-link" data-section="docs">Documentation du club</button>
+      <button class="nav-link" data-section="members">Membres du bureau</button>
+      <button class="nav-link" data-section="join">Nous rejoindre</button>
+    </nav>
+  </header>
+
+  <main class="app-shell">
+    <section class="panel active" id="home">
+  <div class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">Communauté professionnelle · Finance · Tanger</p>
+      <h1>Club des Financiers du Nord</h1>
+      <p class="hero-copy">
+        Une communauté de professionnels de la finance, organisée autour du partage d’expérience,
+        des rencontres de haut niveau et d’une documentation officielle accessible en un clic.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn-main" data-section="events">Découvrir les événements</button>
+        <button class="btn-ghost" data-section="docs">Voir la documentation</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="panel" id="events">
+  <div class="section-head">
+    <span class="eyebrow">Événements</span>
+    <h2>Les derniers événements</h2>
+    <p>Chaque nouvelle carte reprend automatiquement le même style, la même police et la même structure.</p>
+  </div>
+  <div class="cards-grid" id="eventsGrid"></div>
+</section>
+
+    <section class="panel" id="docs">
+  <div class="section-head">
+    <span class="eyebrow">Documentation du club</span>
+    <h2>Documents officiels</h2>
+    <p>Statuts, charte, formulaires d’adhésion, procès-verbal et RIB du club.</p>
+  </div>
+  <div class="cards-grid docs-grid">
+<a class="info-card doc-card" href="/documents/statuts-cfn.pdf" rel="noopener" target="_blank">
+  <span class="badge badge-red">PDF</span>
+  <h3>Statuts du CFN</h3>
+  <p>Version actualisée des statuts de l’association.</p>
+  <span class="doc-cta">Voir le document</span>
+</a>
+<a class="info-card doc-card" href="/documents/charte-cfn.pdf" rel="noopener" target="_blank">
+  <span class="badge badge-red">PDF</span>
+  <h3>Charte du CFN</h3>
+  <p>Principes de fonctionnement et bonne gouvernance.</p>
+  <span class="doc-cta">Voir le document</span>
+</a>
+<a class="info-card doc-card" href="/documents/invitation-reunion-bureau.doc" rel="noopener" target="_blank">
+  <span class="badge badge-red">DOC</span>
+  <h3>Invitation réunion bureau</h3>
+  <p>Modèle d’invitation à une réunion du bureau.</p>
+  <span class="doc-cta">Voir le document</span>
+</a>
+<a class="info-card doc-card" href="/documents/pv-reunion-bureau.doc" rel="noopener" target="_blank">
+  <span class="badge badge-red">DOC</span>
+  <h3>Procès-verbal</h3>
+  <p>Procès-verbal de réunion du bureau.</p>
+  <span class="doc-cta">Voir le document</span>
+</a>
+<a class="info-card doc-card" href="/documents/demande-adhesion-cfn.doc" rel="noopener" target="_blank">
+  <span class="badge badge-red">DOC</span>
+  <h3>Demande d’adhésion</h3>
+  <p>Formulaire d’adhésion au club.</p>
+  <span class="doc-cta">Voir le document</span>
+</a>
+<a class="info-card doc-card" href="/documents/renouvellement-adhesion-cfn.doc" rel="noopener" target="_blank">
+  <span class="badge badge-red">DOC</span>
+  <h3>Renouvellement d’adhésion</h3>
+  <p>Formulaire de renouvellement d’adhésion.</p>
+  <span class="doc-cta">Voir le document</span>
+</a>
+<a class="info-card doc-card" href="/documents/rib-cfn.pdf" rel="noopener" target="_blank">
+  <span class="badge badge-red">PDF</span>
+  <h3>RIB du club</h3>
+  <p>Coordonnées bancaires du CFN.</p>
+  <span class="doc-cta">Voir le document</span>
+</a>
+  </div>
+</section>
+
+    <section class="panel" id="members">
+  <div class="section-head">
+    <span class="eyebrow">Bureau exécutif</span>
+    <h2>Membres du bureau</h2>
+    <p>Les membres du bureau sont présentés dans des profils homogènes, inspirés de l’annuaire officiel.</p>
+  </div>
+  <div class="members-grid">
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="MME. KARIMA FKIHI" src="/assets/members/karima-fkihi.png">
+  </div>
+  <div class="member-copy">
+    <h3>MME. KARIMA FKIHI</h3>
+    <p class="member-role">Présidente</p>
+    <p class="member-desc">Responsable de la direction générale et de la représentation officielle du bureau. Elle supervise l’ensemble des activités, coordonne les efforts des différents pôles et veille à l’atteinte des objectifs stratégiques fixés par l’assemblée.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. ALAMI YOUSSEF" src="/assets/members/alami-youssef.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. ALAMI YOUSSEF</h3>
+    <p class="member-role">1er Vice-président</p>
+    <p class="member-desc">Assiste la Présidente dans ses fonctions et la remplace de plein droit en cas d’absence. Il coordonne des projets spécifiques et assure le suivi régulier des initiatives majeures portées par le bureau.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. ASFOURI HICHAM" src="/assets/members/asfouri-hicham.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. ASFOURI HICHAM</h3>
+    <p class="member-role">2ème Vice-Président</p>
+    <p class="member-desc">Apporte un soutien opérationnel et stratégique à la présidence. Il participe activement à la prise de décisions, à l’animation des commissions et représente le bureau lors d’événements officiels.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="MME. RAHMANE SAMIRA" src="/assets/members/rahmane-samira.png">
+  </div>
+  <div class="member-copy">
+    <h3>MME. RAHMANE SAMIRA</h3>
+    <p class="member-role">Secrétaire Générale</p>
+    <p class="member-desc">Gère l’administration courante, la correspondance officielle et les archives du bureau. Elle assure la préparation logistique des réunions et la rédaction minutieuse des procès-verbaux.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. BOURI RACHID" src="/assets/members/bouri-rachid.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. BOURI RACHID</h3>
+    <p class="member-role">Secrétaire Général Adjoint</p>
+    <p class="member-desc">Seconde la Secrétaire Générale dans toutes ses missions administratives quotidiennes. Il veille à la fluidité de la communication interne entre les membres et garantit la bonne tenue des dossiers.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. SITALEB JALAL" src="/assets/members/sitaleb-jalal.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. SITALEB JALAL</h3>
+    <p class="member-role">Trésorier</p>
+    <p class="member-desc">Responsable exclusif de la gestion financière et comptable. Il élabore le budget annuel, suit rigoureusement les dépenses et recettes, et prépare les bilans financiers présentés aux instances dirigeantes.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. LKHARCHICHI YOUSSEF" src="/assets/members/lkharchichi-youssef.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. LKHARCHICHI YOUSSEF</h3>
+    <p class="member-role">Trésorier Adjoint</p>
+    <p class="member-desc">Assiste le Trésorier dans la tenue quotidienne des comptes et le recouvrement effectif des cotisations. Il garantit la transparence, la sécurité et la régularité de toutes les opérations financières.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. JALOUANE ABDELLAH" src="/assets/members/jalouane-abdellah.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. JALOUANE ABDELLAH</h3>
+    <p class="member-role">Assesseur</p>
+    <p class="member-desc">En tant qu’assesseur, il participe activement aux délibérations du bureau et apporte son expertise technique sur les dossiers en cours. Il veille au strict respect des statuts et du règlement intérieur.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. LAZHAR HAMID" src="/assets/members/lazhar-hamid.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. LAZHAR HAMID</h3>
+    <p class="member-role">Assesseur</p>
+    <p class="member-desc">En tant qu’assesseur, il participe activement aux délibérations du bureau et apporte son expertise technique sur les dossiers en cours. Il veille au strict respect des statuts et du règlement intérieur.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. DEBBAGH TAIB ABDELHANINE" src="/assets/members/debbagh-taib-abdelhanine.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. DEBBAGH TAIB ABDELHANINE</h3>
+    <p class="member-role">Assesseur</p>
+    <p class="member-desc">En tant qu’assesseur, il participe activement aux délibérations du bureau et apporte son expertise technique sur les dossiers en cours. Il veille au strict respect des statuts et du règlement intérieur.</p>
+  </div>
+</article>
+<article class="member-card">
+  <div class="member-portrait">
+    <img alt="M. AKRI ADIL" src="/assets/members/akri-adil.png">
+  </div>
+  <div class="member-copy">
+    <h3>M. AKRI ADIL</h3>
+    <p class="member-role">Assesseur</p>
+    <p class="member-desc">En tant qu’assesseur, il participe activement aux délibérations du bureau et apporte son expertise technique sur les dossiers en cours. Il veille au strict respect des statuts et du règlement intérieur.</p>
+  </div>
+</article>
+  </div>
+</section>
+
+    <section class="panel" id="partners">
+      <div class="section-head">
+        <span class="eyebrow">Partenaires</span>
+        <h2>Partenaires du club</h2>
+        <p>Une sélection des partenaires et réseaux institutionnels cités publiquement dans les événements du club.</p>
+      </div>
+      <div class="cards-grid partners-grid">
+        <article class="info-card partner-card">
+          <span class="badge badge-red">Maroc</span>
+          <h3>Institutions marocaines</h3>
+          <p>Conseil de la Région Tanger-Tétouan-Al Hoceïma, Université Abdelmalek Essaâdi, Chambre de Commerce d’Industrie et de Services, CRI et CGEM TTA.</p>
+        </article>
+        <article class="info-card partner-card">
+          <span class="badge badge-red">Afrique</span>
+          <h3>Partenaires africains</h3>
+          <p>Association Professionnelle des Financiers et Contrôleurs de Gestion des États de l’UEMOA, mise en avant dans le cadre du MAPF23.</p>
+        </article>
+        <article class="info-card partner-card">
+          <span class="badge badge-red">International</span>
+          <h3>Réseaux internationaux</h3>
+          <p>AMCF, COGEREF Tunisie, DFCG France et International CFO Alliance, repris des collaborations publiques du club.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="join">
+      <div class="join-wrap">
+        <div class="join-card">
+          <span class="eyebrow">Nous rejoindre</span>
+          <h2>Rejoindre le Club des Financiers du Nord</h2>
+          <p>
+            Clique sur le bouton ci-dessous pour ouvrir la page LinkedIn officielle du club.
+          </p>
+          <a class="btn-main btn-full" href="https://www.linkedin.com/company/club-des-financiers-du-nord/?fbclid=PAT01DUATDGJRleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacIBU5fa7sb9PNmEZy7SnSqJekSygrWPdZMbk8kovWJCOJE4JSoJqD3U6lMpg_aem_FFeb60f4M5kuLTG7HB0Y_w" target="_blank" rel="noopener noreferrer">Ouvrir LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox hidden" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Photo précédente">‹</button>
+    <img id="lightboxImg" alt="Photo d'événement">
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Photo suivante">›</button>
+  </div>
+
+  <script>
+    const seedEvents = [
+      {
+        badge: "Juin 2026",
+        date: "2026-06-06",
+        title: "Innovation et conformité — facture électronique",
+        description: "Conférence consacrée aux principaux enjeux de la facture électronique au Maroc, avec un focus sur le modèle Clearance et le respect des délais de paiement.",
+        images: []
+      },
+      {
+        badge: "Juin 2025",
+        date: "2025-06-14",
+        title: "Workshop — Contrôle interne",
+        description: "Workshop à l’Hôtel Farah Tanger sur le contrôle interne, animé par Amine Bouyousfi et Loubna Ourtassi, avec des échanges sur les leviers et bonnes pratiques du contrôle interne.",
+        images: []
+      },
+      {
+        badge: "Juillet 2024",
+        date: "2024-07-06",
+        title: "Conférence — Transformation digitale",
+        description: "Conférence sur la transformation digitale au service des métiers de la finance, avec un regard sur les nouvelles dispositions fiscales et les enjeux d’adaptation des fonctions financières.",
+        images: []
+      },
+      {
+        badge: "Avril 2024",
+        date: "2024-04-22",
+        title: "Afterwork — Risques opérationnels & RH",
+        description: "Rencontre autour de la maîtrise des risques opérationnels et de la digitalisation des processus RH, en partenariat avec EPEGA Assurance.",
+        images: []
+      },
+      {
+        badge: "Juin 2023",
+        date: "2023-06-24",
+        title: "MAPF23 — Meeting Africain des Professionnels de la Finance",
+        description: "Troisième édition du MAPF23 à Tanger, organisée avec des partenaires institutionnels autour des défis majeurs de la fonction finance en période de crise.",
+        images: []
+      }
+    ];
+
+    const navButtons = Array.from(document.querySelectorAll('[data-section]'));
+    const panels = Array.from(document.querySelectorAll('.panel'));
+    const eventsGrid = document.getElementById('eventsGrid');
+
+    const escapeHTML = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const fmtDate = (date) => {
+      const d = new Date(date + 'T00:00:00');
+      return d.toLocaleDateString('fr-FR', { day: '2-digit', month: 'long', year: 'numeric' });
+    };
+
+    function showSection(id) {
+      panels.forEach(panel => panel.classList.toggle('active', panel.id === id));
+      navButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.section === id));
+      const hash = '#' + id;
+      if (location.hash !== hash) history.replaceState(null, '', hash);
+      window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+    }
+
+    navButtons.forEach(btn => btn.addEventListener('click', () => {
+      const id = btn.dataset.section;
+      if (id === 'join') {
+        showSection('join');
+        return;
+      }
+      showSection(id);
+    }));
+
+    document.querySelectorAll('[data-section]').forEach(el => {
+      el.addEventListener('click', () => {
+        const id = el.dataset.section;
+        if (id && document.getElementById(id)) showSection(id);
+      });
+    });
+
+    let currentGallery = [];
+    let currentIndex = 0;
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+
+    function openLightbox(images, index = 0) {
+      currentGallery = images;
+      currentIndex = index;
+      lightboxImg.src = currentGallery[currentIndex];
+      lightbox.classList.remove('hidden');
+      lightbox.setAttribute('aria-hidden', 'false');
+    }
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightbox.setAttribute('aria-hidden', 'true');
+    }
+    function shiftLightbox(delta) {
+      if (!currentGallery.length) return;
+      currentIndex = (currentIndex + delta + currentGallery.length) % currentGallery.length;
+      lightboxImg.src = currentGallery[currentIndex];
+    }
+
+    let touchStartX = 0;
+    let touchEndX = 0;
+    const swipeThreshold = 40;
+    lightbox.addEventListener('touchstart', (e) => {
+      if (!e.changedTouches || !e.changedTouches.length) return;
+      touchStartX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    lightbox.addEventListener('touchend', (e) => {
+      if (!e.changedTouches || !e.changedTouches.length) return;
+      touchEndX = e.changedTouches[0].clientX;
+      const delta = touchEndX - touchStartX;
+      if (Math.abs(delta) >= swipeThreshold) shiftLightbox(delta < 0 ? 1 : -1);
+    }, { passive: true });
+
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    document.getElementById('lightboxPrev').addEventListener('click', () => shiftLightbox(-1));
+    document.getElementById('lightboxNext').addEventListener('click', () => shiftLightbox(1));
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') shiftLightbox(-1);
+      if (e.key === 'ArrowRight') shiftLightbox(1);
+    });
+
+    function renderEvents(events) {
+      const list = [...events].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+      eventsGrid.innerHTML = list.map(ev => {
+        const images = Array.isArray(ev.images) ? ev.images.filter(Boolean) : [];
+        const media = images.length
+          ? `
+            <button type="button" class="event-media" data-images="${encodeURIComponent(JSON.stringify(images))}" aria-label="Ouvrir la galerie de ${escapeHTML(ev.title)}">
+              <img src="${images[0]}" alt="${escapeHTML(ev.title)}">
+              ${images.length > 1 ? `<span class="photo-count">${images.length} photos</span>` : ''}
+            </button>`
+          : '';
+        const textOnlyClass = images.length ? '' : ' event-card--textonly';
+        return `
+          <article class="info-card event-card${textOnlyClass}">
+            ${media}
+            <span class="badge badge-red">${escapeHTML(ev.badge || fmtDate(ev.date || '2026-01-01'))}</span>
+            <h3>${escapeHTML(ev.title)}</h3>
+            <p>${escapeHTML(ev.description)}</p>
+          </article>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.event-media').forEach(el => {
+        el.addEventListener('click', () => openLightbox(JSON.parse(decodeURIComponent(el.dataset.images)), 0));
+      });
+    }
+
+    async function loadEvents() {
+      try {
+        const res = await fetch('/api/events', { cache: 'no-store' });
+        const events = await res.json();
+        renderEvents(Array.isArray(events) && events.length ? events : seedEvents);
+      } catch (e) {
+        renderEvents(seedEvents);
+      }
+    }
+
+    const initial = (location.hash || '#home').replace('#', '');
+    showSection(document.getElementById(initial) ? initial : 'home');
+    loadEvents();
+  </script>
+</body>
+</html>
